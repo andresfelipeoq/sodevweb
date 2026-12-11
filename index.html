@@ -1,28 +1,326 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-  <title>Portafolio Sodevweb</title>
-  <meta charset="UTF-8">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
-<link rel="apple-touch-icon" href="favicon.png">
-  <style>
-    body {
-      margin: 0;
-      background-color: #0f172a;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-    }
-    iframe {
-      width: 90%;
-      height: 95vh;
-      border: none;
-      box-shadow: 0 0 20px rgba(0,0,0,0.5);
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sodevweb | Ingeniería de Software y Soluciones Tecnológicas en Colombia</title>
+<meta name="description" content="Sodevweb es una empresa colombiana de ingeniería de software, consultoría y formación tecnológica. Desarrollo de software a medida desde Manizales para todo el país y 35 cursos gratuitos.">
+<meta name="keywords" content="Sodevweb, desarrollo de software en Colombia, ingeniería de software, desarrollo web, aplicaciones empresariales, desarrollo de aplicaciones móviles, consultoría tecnológica, cursos gratuitos de programación, desarrollo de software en Manizales">
+<meta name="theme-color" content="#071931">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="Sodevweb">
+<meta property="og:title" content="Sodevweb | Ingeniería de Software, Tecnología y Formación">
+<meta property="og:description" content="Soluciones de software a medida desde Manizales para todo Colombia, consultoría tecnológica y 35 cursos gratuitos.">
+<!-- Al publicar el sitio, cambia esta ruta por la URL absoluta de la imagen (por ejemplo https://tudominio.com/LOGO_SODEVWEB.jpeg). -->
+<meta property="og:image" content="LOGO_SODEVWEB.jpeg">
+<link rel="icon" type="image/jpeg" href="LOGO_SODEVWEB.jpeg">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Sodevweb","description":"Ingeniería de Software, Tecnología y Formación","foundingDate":"2024","foundingLocation":"Medellín, Colombia","email":"sodevweb26@gmail.com","telephone":"+57 301 552 1297","address":{"@type":"PostalAddress","streetAddress":"Edificio Multiplaza El Cable, Cra. 21 #64A-33, Oficina 201","addressLocality":"Manizales","addressRegion":"Caldas","addressCountry":"CO"},"sameAs":["https://www.youtube.com/@sodevweb26","https://www.youtube.com/@TecnicosUdeCaldas"]}</script>
 </head>
 <body>
-  <iframe src="Portafolio Sodevweb.pdf"></iframe>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c2a52"/><stop offset="1" stop-color="#071931"/></linearGradient>
+    <linearGradient id="gb1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fd4ff"/><stop offset="1" stop-color="#0495FB"/></linearGradient>
+    <linearGradient id="gb2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0495FB"/><stop offset="1" stop-color="#0a4aa8"/></linearGradient>
+  </defs>
+  <symbol id="w" viewBox="0 0 200 130"><rect width="200" height="130" rx="10" class="l3"/><path d="M0 10a10 10 0 0 1 10-10h180a10 10 0 0 1 10 10v12H0z" class="l4"/><circle cx="14" cy="11" r="3.500" class="ac"/><circle cx="26" cy="11" r="3.500" class="wh"/><circle cx="38" cy="11" r="3.500" class="dm"/></symbol>
+  <symbol id="srv" viewBox="0 0 120 30"><rect width="120" height="30" rx="6" class="l4"/><circle cx="14" cy="15" r="4" class="ac"/><rect x="28" y="12" width="60" height="6" rx="3" class="dm"/><circle cx="104" cy="15" r="4" class="wh"/></symbol>
+  <symbol id="cloud" viewBox="0 0 120 70"><path d="M30 60a22 22 0 0 1-2-44 30 30 0 0 1 58-2 24 24 0 0 1 6 46z" class="g1"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><path d="M23.500 6.200a3 3 0 0 0-2.100-2.100C19.500 3.600 12 3.600 12 3.600s-7.500 0-9.400.5A3 3 0 0 0 .5 6.200C0 8.100 0 12 0 12s0 3.900.5 5.800a3 3 0 0 0 2.100 2.100c1.900.5 9.400.5 9.400.5s7.500 0 9.400-.5a3 3 0 0 0 2.100-2.100c.5-1.900.5-5.800.5-5.800s0-3.900-.5-5.800ZM9.600 15.600V8.400l6.200 3.600-6.200 3.600Z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2Zm5.800 14.200c-.2.700-1.400 1.300-1.900 1.300-.5.100-1.100.100-1.800-.1a11 11 0 0 1-4.700-2.700 9.200 9.200 0 0 1-2.200-3.700c-.4-1.300 0-2 .6-2.600.2-.2.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 1.900c.1.200.1.400 0 .5l-.4.600c-.1.200-.3.300-.1.600a6.400 6.400 0 0 0 2.700 2.400c.3.100.4.100.6-.1l.8-1c.2-.2.300-.2.600-.1l1.800.9c.3.100.4.200.5.300.1.200.1.800-.1 1.500Z"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="m12 5 8 8-1.400 1.400L13 8.800V20h-2V8.800l-5.600 5.600L4 13l8-8Z"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 3h7v7h-2V6.400l-8.300 8.300-1.400-1.400L17.600 5H14V3ZM5 5h6v2H5v12h12v-6h2v8H3V5h2Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 3.200V17h16V8.200l-8 5.300-8-5.300ZM5.500 7 12 11.300 18.500 7h-13Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.200 7 13 7 13s7-7.800 7-13a7 7 0 0 0-7-7Zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5Z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8.500 7 3.500 12l5 5 1.400-1.400L6.300 12l3.600-3.600L8.500 7Zm7 0-1.400 1.400 3.600 3.600-3.600 3.600 1.400 1.400 5-5-5-5ZM13.200 5l-2.400.5-1 14 2.400-.5 1-14Z"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.900 9h-3.200a15 15 0 0 0-1.500-6A8 8 0 0 1 18.900 11ZM12 4c.8 1 1.600 3.200 1.700 7h-3.400C10.400 7.200 11.200 5 12 4ZM4.600 13h3.200a15 15 0 0 0 1.500 6A8 8 0 0 1 4.600 13Zm3.200-2H4.600a8 8 0 0 1 4.700-6 15 15 0 0 0-1.500 6ZM12 20c-.8-1-1.600-3.200-1.700-7h3.400c-.1 3.800-.9 6-1.700 7Zm2.700-1a15 15 0 0 0 1.500-6h3.200a8 8 0 0 1-4.700 6Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm0 3v13h8V5H8Zm4 15.200a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></symbol>
+  <symbol id="i-data" viewBox="0 0 24 24"><path d="M4 20V4h2v14h14v2H4Zm4-4v-5h3v5H8Zm5 0V7h3v9h-3Zm5 0v-3h3v3h-3Z"/></symbol>
+  <symbol id="i-game" viewBox="0 0 24 24"><path d="M7 7h10a5 5 0 0 1 4.800 3.600l1 4A3.200 3.200 0 0 1 17.700 17l-1.700-2H8l-1.700 2A3.200 3.200 0 0 1 1.200 14.600l1-4A5 5 0 0 1 7 7Zm.5 3v1.500H6v1.500h1.500v1.500H9V13h1.500v-1.500H9V10H7.500Zm8.500 1.200a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400Zm2.400 2.400a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400Z"/></symbol>
+  <symbol id="i-build" viewBox="0 0 24 24"><path d="M3 21V3h12v6h6v12H3Zm2-2h3v-3H5v3Zm0-5h3v-3H5v3Zm0-5h3V6H5v3Zm5 10h3v-3h-3v3Zm0-5h3v-3h-3v3Zm0-5h3V6h-3v3Zm5 10h4v-8h-4v8Z"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 2c3.500 2 5.500 5.500 5.500 9.500l2.500 2.500v4l-3.500-1.500H7.500L4 18v-4l2.500-2.500C6.500 7.500 8.500 4 12 2Zm0 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-2 11h4l-2 3-2-3Z"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.900V17h2V9L12 3Zm-6 9.800V17c0 1.700 2.700 3 6 3s6-1.300 6-3v-4.200l-6 3.300-6-3.300Z"/></symbol>
+  <symbol id="i-gov" viewBox="0 0 24 24"><path d="M12 2 2 7v2h20V7L12 2ZM4 11v7H2v3h20v-3h-2v-7h-3v7h-2v-7h-4v7H9v-7H6v7H4v-7Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m9.500 16.200-4-4L4 13.700l5.500 5.500L20 8.700 18.500 7.200l-9 9Z"/></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="wrap nv">
+    <a class="brand" href="#inicio" aria-label="Sodevweb, ir al inicio"><img src="LOGO_SODEVWEB.jpeg" width="1254" height="1254" alt="Logotipo de Sodevweb"></a>
+    <nav id="nav" aria-label="Principal">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#soluciones">Soluciones</a></li>
+        <li><a href="#formacion">Formación</a></li>
+        <li><a href="#cursos">Cursos gratuitos</a></li>
+        <li><a href="#youtube">YouTube</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="btn sm cta" href="#contacto">Contáctanos</a>
+    <button id="menuBtn" class="mb" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="contenido">
+<!-- INICIO -->
+<section id="inicio" class="hero dk">
+  <div class="wrap hero-g">
+    <div class="hero-t">
+      <p class="eyebrow">Ingeniería de Software, Tecnología y Formación</p>
+      <h1>Ingeniería de Software y Soluciones Tecnológicas</h1>
+      <p class="lead">Desarrollamos software, plataformas digitales y soluciones tecnológicas que impulsan la transformación de empresas, instituciones y emprendimientos.</p>
+      <p class="loc"><svg width="18" height="18" aria-hidden="true"><use href="#i-pin"/></svg>Desde Manizales, Colombia, desarrollamos proyectos tecnológicos para todo el país.</p>
+      <div class="acts"><a class="btn" href="#servicios">Conoce nuestros servicios</a><a class="btn ghost" href="#cursos">Explora nuestros cursos gratuitos</a></div>
+      <ul class="stats">
+        <li><b>2024</b><span>Año de creación en Medellín</span></li>
+        <li><b data-count>35</b><span>Cursos gratuitos</span></li>
+        <li><b>2</b><span>Canales de YouTube</span></li>
+      </ul>
+    </div>
+    <div class="hero-a">
+      <svg class="art hero-art" viewBox="0 0 560 460" role="img" aria-label="Ilustración de arquitectura de software: capas apiladas conectadas con ventanas de código, servidores y la nube">
+        <rect class="bg" width="560" height="460" rx="28"/>
+        <path class="ln dsh" d="M70 90C130 40 200 60 250 110M470 120c-40 40-80 40-120 10M110 380c60 40 120 20 170-20"/>
+        <polygon class="g2" points="280,262 430,336 280,410 130,336"/>
+        <polygon class="l4" points="280,226 430,300 280,374 130,300"/>
+        <polygon class="g1" points="280,190 430,264 280,338 130,264"/>
+        <path class="ln" d="M280 190v-56M130 264v-40M430 264v-40"/>
+        <use href="#cloud" x="222" y="52" width="116" height="68"/>
+        <use href="#w" x="30" y="108" width="170" height="110"/>
+        <rect class="g1" x="46" y="146" width="70" height="7" rx="3"/><rect class="dm" x="46" y="162" width="110" height="7" rx="3"/><rect class="ac" x="46" y="178" width="54" height="7" rx="3"/>
+        <use href="#w" x="360" y="96" width="170" height="110"/>
+        <rect class="dm" x="376" y="134" width="100" height="7" rx="3"/><rect class="g1" x="376" y="150" width="60" height="7" rx="3"/><rect class="dm" x="376" y="166" width="120" height="7" rx="3"/>
+        <use href="#srv" x="404" y="318" width="120" height="30"/><use href="#srv" x="404" y="354" width="120" height="30"/>
+        <circle class="ac pulse" cx="130" cy="224" r="9"/><circle class="wh pulse" cx="430" cy="224" r="9"/><circle class="ac pulse" cx="280" cy="134" r="9"/>
+        <text class="tx big" x="226" y="284">&lt;/&gt;</text>
+      </svg>
+      <div class="logo-badge"><img src="LOGO_SODEVWEB.jpeg" width="1254" height="1254" alt="Logotipo de Sodevweb en tarjeta blanca"></div>
+    </div>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros" class="sec lt">
+  <div class="wrap two">
+    <div>
+      <p class="kick">Nosotros</p>
+      <h2>Convertimos necesidades reales en soluciones tecnológicas</h2>
+      <p class="rv">En Sodevweb convertimos necesidades reales en soluciones tecnológicas. Desde nuestra creación en Medellín en 2024, hemos orientado nuestro trabajo al desarrollo de software y la innovación tecnológica. Actualmente desarrollamos nuestras actividades desde Manizales, Caldas, con un enfoque universitario y académico que fortalece nuestra visión tecnológica. Trabajamos en proyectos para clientes de cualquier parte de Colombia.</p>
+      <blockquote class="quote rv">“Transformamos ideas y necesidades en soluciones tecnológicas mediante ingeniería de software, innovación y conocimiento.”</blockquote>
+      <ul class="pills rv">
+        <li>Innovación tecnológica</li><li>Calidad de software</li><li>Soluciones a medida</li><li>Aprendizaje continuo</li><li>Adaptabilidad</li><li>Orientación a resultados</li><li>Acompañamiento tecnológico</li>
+      </ul>
+    </div>
+    <div class="rv">
+      <svg class="art" viewBox="0 0 400 300" role="img" aria-label="Ilustración de la trayectoria de Sodevweb: de Medellín en 2024 a Manizales con alcance nacional, junto a una ventana de código">
+        <rect class="bg" width="400" height="300" rx="22"/>
+        <use href="#w" x="30" y="28" width="200" height="130"/>
+        <rect class="g1" x="48" y="66" width="80" height="8" rx="4"/><rect class="dm" x="48" y="84" width="140" height="8" rx="4"/><rect class="ac" x="48" y="102" width="60" height="8" rx="4"/><rect class="dm" x="48" y="120" width="110" height="8" rx="4"/>
+        <path class="ln dsh" d="M70 250C130 190 200 270 330 200"/>
+        <circle class="ac pulse" cx="70" cy="250" r="11"/><circle class="wh pulse" cx="330" cy="200" r="11"/>
+        <text class="tx" x="40" y="282">Medellín · 2024</text><text class="tx" x="262" y="232">Manizales · hoy</text>
+        <use href="#cloud" x="276" y="40" width="90" height="52"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios" class="sec dk">
+  <div class="wrap">
+    <p class="kick">Servicios profesionales</p>
+    <h2>Ingeniería de software como eje de cada solución</h2>
+    <p class="intro">Desarrollamos soluciones tecnológicas a medida integrando ingeniería de software, programación, arquitectura, datos, infraestructura, automatización y formación especializada.</p>
+    <div class="cards3">
+      <article class="svc tilt rv"><svg class="art" viewBox="0 0 400 220" role="img" aria-label="Ventana de código para ingeniería y desarrollo de software"><rect class="bg" width="400" height="220" rx="16"/><use href="#w" x="34" y="30" width="250" height="160"/><rect class="g1" x="56" y="76" width="96" height="8" rx="4"/><rect class="dm" x="56" y="94" width="160" height="8" rx="4"/><rect class="ac" x="56" y="112" width="70" height="8" rx="4"/><rect class="dm" x="56" y="130" width="130" height="8" rx="4"/><text class="tx big" x="300" y="130">&lt;/&gt;</text><circle class="ac pulse" cx="350" cy="50" r="9"/></svg>
+        <div class="svc-b"><span class="idx">01</span><h3>Ingeniería y Desarrollo de Software</h3><p class="mut">Servicio principal de Sodevweb.</p>
+        <ul class="ticks"><li>Desarrollo de software a medida</li><li>Aplicaciones empresariales</li><li>Sistemas administrativos y de gestión</li><li>Desarrollo backend</li><li>Desarrollo frontend</li><li>Desarrollo full stack</li><li>Arquitectura de software</li><li>Diseño y administración de bases de datos</li><li>Modernización de aplicaciones</li><li>Mantenimiento y evolución de sistemas existentes</li></ul>
+        <a class="btn sm mailto" href="mailto:sodevweb26@gmail.com" data-asunto="Solicitud de información: Ingeniería y Desarrollo de Software">Solicitar información</a></div></article>
+      <article class="svc tilt rv"><svg class="art" viewBox="0 0 400 220" role="img" aria-label="Navegador web y teléfono móvil que representan aplicaciones y plataformas digitales"><rect class="bg" width="400" height="220" rx="16"/><use href="#w" x="30" y="36" width="230" height="150"/><rect class="g1" x="50" y="78" width="190" height="34" rx="6"/><rect class="dm" x="50" y="124" width="90" height="46" rx="6"/><rect class="dm" x="150" y="124" width="90" height="46" rx="6"/><rect class="l4" x="276" y="30" width="86" height="164" rx="16"/><rect class="g2" x="286" y="48" width="66" height="30" rx="6"/><rect class="dm" x="286" y="88" width="66" height="14" rx="5"/><rect class="dm" x="286" y="108" width="66" height="14" rx="5"/><circle class="wh" cx="319" cy="176" r="5"/></svg>
+        <div class="svc-b"><span class="idx">02</span><h3>Aplicaciones y Plataformas Digitales</h3>
+        <ul class="ticks"><li>Aplicaciones web</li><li>Plataformas empresariales</li><li>Sistemas institucionales</li><li>Portales web</li><li>Plataformas educativas</li><li>Comercio electrónico</li><li>Aplicaciones móviles Android e iOS, según las necesidades y el alcance del proyecto</li><li>Soluciones multiplataforma</li></ul>
+        <a class="btn sm mailto" href="mailto:sodevweb26@gmail.com" data-asunto="Solicitud de información: Aplicaciones y Plataformas Digitales">Solicitar información</a></div></article>
+      <article class="svc tilt rv"><svg class="art" viewBox="0 0 400 220" role="img" aria-label="Nodos conectados que representan integraciones y automatización"><rect class="bg" width="400" height="220" rx="16"/><path class="ln dsh" d="M80 110h80M240 110h80M200 70V40M200 150v30M120 60l50 30M280 160l-50-30"/><circle class="g1" cx="70" cy="110" r="30"/><circle class="g2" cx="330" cy="110" r="30"/><circle class="l4 st2" cx="200" cy="110" r="38"/><circle class="ac pulse" cx="200" cy="110" r="14"/><circle class="wh" cx="200" cy="32" r="12"/><circle class="wh" cx="200" cy="188" r="12"/><circle class="ac" cx="110" cy="50" r="10"/><circle class="ac" cx="290" cy="170" r="10"/><path class="ln" d="m55 110 12 12 22-24M316 110h28M330 96v28"/></svg>
+        <div class="svc-b"><span class="idx">03</span><h3>Integraciones y Automatización</h3>
+        <ul class="ticks"><li>Desarrollo e integración de API REST</li><li>Integración de servicios externos</li><li>Integración de pasarelas de pago</li><li>Conexión entre plataformas y sistemas empresariales</li><li>Sincronización de datos</li><li>Automatización de procesos</li><li>Optimización de flujos de trabajo</li></ul>
+        <a class="btn sm mailto" href="mailto:sodevweb26@gmail.com" data-asunto="Solicitud de información: Integraciones y Automatización">Solicitar información</a></div></article>
+      <article class="svc tilt rv"><svg class="art" viewBox="0 0 400 220" role="img" aria-label="Servidores y nube que representan la infraestructura y arquitectura tecnológica"><rect class="bg" width="400" height="220" rx="16"/><use href="#cloud" x="140" y="16" width="130" height="76"/><path class="ln dsh" d="M205 96v30M120 134V126h170v8"/><use href="#srv" x="40" y="136" width="150" height="38"/><use href="#srv" x="40" y="132" width="0" height="0"/><use href="#srv" x="210" y="136" width="150" height="38"/><use href="#srv" x="210" y="178" width="150" height="30"/><use href="#srv" x="40" y="178" width="150" height="30"/><circle class="ac pulse" cx="60" cy="40" r="9"/><circle class="wh pulse" cx="350" cy="52" r="9"/></svg>
+        <div class="svc-b"><span class="idx">04</span><h3>Infraestructura y Arquitectura Tecnológica</h3>
+        <ul class="ticks"><li>Diseño de arquitectura tecnológica</li><li>Configuración de servidores</li><li>Despliegue de aplicaciones</li><li>Infraestructura cloud</li><li>Docker y contenedores</li><li>Integración y despliegue continuo (CI/CD)</li><li>Administración de bases de datos</li><li>Optimización de rendimiento</li><li>Gestión de entornos de desarrollo y producción</li></ul>
+        <a class="btn sm mailto" href="mailto:sodevweb26@gmail.com" data-asunto="Solicitud de información: Infraestructura y Arquitectura Tecnológica">Solicitar información</a></div></article>
+      <article class="svc tilt rv"><svg class="art" viewBox="0 0 400 220" role="img" aria-label="Panel de análisis con gráficos y lupa que representa la consultoría tecnológica"><rect class="bg" width="400" height="220" rx="16"/><rect class="l3" x="40" y="30" width="250" height="160" rx="12"/><rect class="g1" x="64" y="130" width="30" height="40" rx="4"/><rect class="g2" x="106" y="104" width="30" height="66" rx="4"/><rect class="g1" x="148" y="80" width="30" height="90" rx="4"/><rect class="ac" x="190" y="112" width="30" height="58" rx="4"/><rect class="dm" x="64" y="48" width="120" height="8" rx="4"/><circle class="ln" cx="290" cy="120" r="46" fill="rgba(4,149,251,.15)"/><path class="ln" d="m322 154 36 36"/><path class="ln" d="m270 122 14 14 26-30"/></svg>
+        <div class="svc-b"><span class="idx">05</span><h3>Consultoría y Evolución Tecnológica</h3>
+        <ul class="ticks"><li>Asesoría en proyectos de software</li><li>Levantamiento y análisis de requerimientos</li><li>Evaluación de soluciones tecnológicas</li><li>Auditoría técnica de aplicaciones</li><li>Consultoría en arquitectura de software</li><li>Modernización tecnológica</li><li>Mantenimiento de aplicaciones</li><li>Soporte técnico especializado</li><li>Optimización y evolución de plataformas</li></ul>
+        <a class="btn sm mailto" href="mailto:sodevweb26@gmail.com" data-asunto="Solicitud de información: Consultoría y Evolución Tecnológica">Solicitar información</a></div></article>
+      <article class="svc tilt rv"><svg class="art" viewBox="0 0 400 220" role="img" aria-label="Computador portátil, libro y birrete que representan la formación tecnológica"><rect class="bg" width="400" height="220" rx="16"/><rect class="l4" x="70" y="52" width="190" height="112" rx="10"/><rect class="g2" x="82" y="64" width="166" height="88" rx="6"/><rect class="wh" x="96" y="80" width="70" height="7" rx="3"/><rect class="dm" x="96" y="96" width="120" height="7" rx="3"/><rect class="dm" x="96" y="112" width="96" height="7" rx="3"/><path class="l4" d="M40 168h250l-16 18H56z"/><polygon class="g1" points="320,70 380,96 320,122 260,96"/><path class="g1" d="M290 112v28c0 10 60 10 60 0v-28l-30 14z"/><path class="ln" d="M380 96v34"/></svg>
+        <div class="svc-b"><span class="idx">06</span><h3>Formación y Capacitación Tecnológica</h3><p class="mut">Sodevweb también ofrece formación en diferentes áreas del desarrollo de software y la tecnología.</p>
+        <ul class="ticks"><li>Capacitación empresarial</li><li>Formación para instituciones educativas</li><li>Cursos especializados de programación</li><li>Ingeniería de software</li><li>Desarrollo web y móvil</li><li>Bases de datos</li><li>Infraestructura y redes</li><li>Inteligencia artificial</li><li>Ciencia e ingeniería de datos</li><li>Desarrollo de videojuegos</li><li>Consultoría y asesoría especializada</li></ul>
+        <p class="note">La formación gratuita disponible en este sitio es distinta de la capacitación empresarial y la asesoría especializada, que se contratan directamente con Sodevweb.</p>
+        <a class="btn sm mailto" href="mailto:sodevweb26@gmail.com" data-asunto="Solicitud de información: Formación y Capacitación Tecnológica">Solicitar información</a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUCIONES Y MODALIDADES -->
+<section id="soluciones" class="sec lt">
+  <div class="wrap">
+    <p class="kick">Soluciones</p>
+    <h2>Soluciones según el tipo de cliente</h2>
+    <div class="cards4">
+      <article class="sol tilt rv"><span class="ico"><svg width="34" height="34" aria-hidden="true"><use href="#i-build"/></svg></span><h3>Empresas</h3><p>Sistemas empresariales, automatización, plataformas administrativas, integración de información y optimización de operaciones.</p></article>
+      <article class="sol tilt rv"><span class="ico"><svg width="34" height="34" aria-hidden="true"><use href="#i-rocket"/></svg></span><h3>Emprendedores y startups</h3><p>Desarrollo de MVP, aplicaciones, plataformas digitales, productos tecnológicos y acompañamiento en la construcción de ideas de negocio.</p></article>
+      <article class="sol tilt rv"><span class="ico"><svg width="34" height="34" aria-hidden="true"><use href="#i-cap"/></svg></span><h3>Instituciones educativas y universidades</h3><p>Plataformas académicas, sistemas administrativos, herramientas de gestión, soluciones educativas y transformación digital.</p></article>
+      <article class="sol tilt rv"><span class="ico"><svg width="34" height="34" aria-hidden="true"><use href="#i-gov"/></svg></span><h3>Sector público</h3><p>Sistemas institucionales, gestión documental, digitalización de procedimientos, plataformas de información y soluciones tecnológicas orientadas a entidades públicas.</p></article>
+    </div>
+    <h3 class="sub-h">Modalidades de trabajo</h3>
+    <div class="cards2">
+      <article class="mod rv"><span class="idx">A</span><h3>Desarrollo por proyectos</h3><p>Análisis, planificación, diseño, desarrollo, pruebas, implementación y entrega de soluciones tecnológicas de acuerdo con los requerimientos del cliente.</p></article>
+      <article class="mod rv"><span class="idx">B</span><h3>Servicios tecnológicos continuos</h3><p>Mantenimiento, soporte, mejoras, actualizaciones, optimización y acompañamiento tecnológico mediante acuerdos de servicio.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- FORMACIÓN -->
+<section id="formacion" class="sec dk">
+  <div class="wrap two">
+    <div>
+      <p class="kick">Formación y Academia Sodevweb</p>
+      <h2>El conocimiento tecnológico debe estar al alcance de todos</h2>
+      <p class="rv">En Sodevweb promovemos el aprendizaje continuo mediante cursos y recursos educativos gratuitos, diseñados para fortalecer las competencias de estudiantes, desarrolladores y profesionales.</p>
+      <ul class="ticks rv"><li>35 cursos gratuitos organizados en cinco categorías</li><li>Cada curso tiene su propia página, con acceso directo</li><li>Videos complementarios en el canal Técnicos UdeCaldas</li></ul>
+      <div class="acts"><a class="btn" href="#cursos">Ver los cursos gratuitos</a><a class="btn ghost" href="#capacitacion">Capacitación empresarial</a></div>
+    </div>
+    <div class="rv"><svg class="art" viewBox="0 0 400 300" role="img" aria-label="Tarjetas de cursos con barras de progreso y un botón de reproducción que representan la academia"><rect class="bg" width="400" height="300" rx="22"/><rect class="l4" x="40" y="168" width="260" height="84" rx="12"/><rect class="l3" x="52" y="104" width="260" height="84" rx="12"/><rect class="g2" x="64" y="40" width="260" height="84" rx="12"/><rect class="wh" x="84" y="62" width="110" height="9" rx="4"/><rect class="dm" x="84" y="82" width="170" height="8" rx="4"/><rect class="dm" x="84" y="98" width="130" height="8" rx="4"/><circle class="g1" cx="290" cy="82" r="20"/><path class="wh" d="m284 72 18 10-18 10z"/><rect class="dm" x="72" y="130" width="150" height="8" rx="4"/><rect class="g1" x="72" y="148" width="100" height="8" rx="4"/><use href="#i-code" x="326" y="200" width="46" height="46" class="g1"/></svg></div>
+  </div>
+</section>
+
+<!-- CURSOS GRATUITOS -->
+<section id="cursos" class="sec lt">
+  <div class="wrap">
+    <p class="kick">Cursos gratuitos</p>
+    <h2>Catálogo de <span id="total">35</span> cursos gratuitos</h2>
+    <p class="intro">Todos los cursos son gratuitos y abren su página en una pestaña nueva. Busca por nombre o filtra por categoría.</p>
+    <div class="buscador"><label class="sr" for="buscar">Buscar curso por nombre</label><input id="buscar" type="search" placeholder="Buscar curso por nombre" autocomplete="off"><p id="conteo" class="mut" aria-live="polite"></p></div>
+    <div id="tabs" class="tabs" role="tablist" aria-label="Categorías de cursos"></div>
+    <div id="cgrid" class="cgrid" role="tabpanel" aria-live="polite"></div>
+    <p id="vacio" class="vacio" hidden>No encontramos cursos con esa búsqueda. Prueba con otro nombre o cambia la categoría.</p>
+  </div>
+</section>
+
+<!-- YOUTUBE -->
+<section id="youtube" class="sec dk">
+  <div class="wrap">
+    <p class="kick">Presencia digital</p>
+    <h2>Nuestros canales de YouTube</h2>
+    <p class="intro">Sodevweb cuenta con dos canales que cumplen funciones diferentes: uno institucional y uno educativo.</p>
+    <div class="cards2">
+      <article class="yt tilt rv">
+        <svg class="art" viewBox="0 0 400 200" role="img" aria-label="Pantalla de video con botón de reproducción y gráficos corporativos"><rect class="bg" width="400" height="200" rx="16"/><rect class="l4" x="40" y="26" width="240" height="140" rx="12"/><circle class="g1" cx="160" cy="96" r="34"/><path class="wh" d="m150 80 28 16-28 16z"/><rect class="g2" x="300" y="40" width="64" height="20" rx="6"/><rect class="dm" x="300" y="74" width="64" height="12" rx="5"/><rect class="dm" x="300" y="96" width="44" height="12" rx="5"/><use href="#cloud" x="296" y="124" width="70" height="40"/></svg>
+        <div class="yt-b"><span class="badge"><svg width="18" height="18" aria-hidden="true"><use href="#i-yt"/></svg>Canal oficial</span><h3>Sodevweb</h3><p>Es el canal institucional de la empresa: su canal oficial de comunicación audiovisual. Allí compartimos contenido sobre la presentación de Sodevweb, servicios tecnológicos, proyectos y soluciones de software, innovación y desarrollo tecnológico, novedades empresariales y contenido corporativo y divulgativo.</p>
+        <a class="btn" href="https://www.youtube.com/@sodevweb26" target="_blank" rel="noopener noreferrer">Visitar canal de Sodevweb<svg width="16" height="16" aria-hidden="true"><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="yt tilt rv">
+        <svg class="art" viewBox="0 0 400 200" role="img" aria-label="Pantalla de video con birrete y libro que representan el canal educativo"><rect class="bg" width="400" height="200" rx="16"/><rect class="l4" x="40" y="26" width="240" height="140" rx="12"/><circle class="g1" cx="160" cy="96" r="34"/><path class="wh" d="m150 80 28 16-28 16z"/><polygon class="g2" points="332,40 372,56 332,72 292,56"/><path class="g2" d="M310 66v18c0 8 44 8 44 0V66l-22 9z"/><rect class="l4" x="296" y="116" width="72" height="46" rx="6"/><rect class="g1" x="306" y="128" width="52" height="6" rx="3"/><rect class="dm" x="306" y="142" width="38" height="6" rx="3"/></svg>
+        <div class="yt-b"><span class="badge alt"><svg width="18" height="18" aria-hidden="true"><use href="#i-yt"/></svg>Canal educativo</span><h3>Técnicos UdeCaldas</h3><p>Contiene los videos y recursos audiovisuales relacionados con los cursos y contenidos educativos. Puedes complementar tus cursos gratuitos con los contenidos audiovisuales disponibles en este canal.</p>
+        <a class="btn" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener noreferrer">Ver videos de los cursos<svg width="16" height="16" aria-hidden="true"><use href="#i-ext"/></svg></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CAPACITACIÓN EMPRESARIAL -->
+<section id="capacitacion" class="sec band">
+  <div class="wrap two">
+    <div>
+      <p class="kick">Capacitación empresarial y asesoría</p>
+      <h2>¿Tu empresa necesita fortalecer sus capacidades tecnológicas?</h2>
+      <p>Sodevweb ofrece capacitación y acompañamiento especializado. Las capacitaciones pueden adaptarse a las necesidades de empresas, instituciones y equipos de trabajo. Este servicio es distinto de los cursos gratuitos del sitio y se contrata directamente con Sodevweb.</p>
+      <div class="acts"><a class="btn mailto" href="mailto:sodevweb26@gmail.com" data-asunto="Solicitud de asesoría – Sodevweb">Solicitar asesoría</a><a class="btn ghost wa" href="https://wa.me/573015521297" target="_blank" rel="noopener noreferrer" data-texto="Hola, quiero solicitar asesoría de Sodevweb.">Escribir por WhatsApp</a></div>
+    </div>
+    <ul class="ticks two-col rv"><li>Programación y desarrollo de software</li><li>Ingeniería de software</li><li>Bases de datos</li><li>Desarrollo web</li><li>Desarrollo móvil</li><li>Arquitectura de software</li><li>Infraestructura y redes</li><li>Inteligencia artificial</li><li>Ciencia de datos</li><li>Automatización y transformación digital</li></ul>
+  </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos" class="sec lt">
+  <div class="wrap">
+    <p class="kick">Productos y soluciones propias</p>
+    <h2>Soluciones tecnológicas desarrolladas por Sodevweb</h2>
+    <p class="intro">Sodevweb desarrolla soluciones tecnológicas propias. Esta sección está preparada para presentar cada producto con su nombre, descripción, funcionalidades, imágenes, beneficios y público objetivo.</p>
+    <div id="prodGrid" class="cards3"></div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section id="proceso" class="sec dk">
+  <div class="wrap">
+    <p class="kick">Proceso de desarrollo</p>
+    <h2>Cómo trabajamos</h2>
+    <ol class="steps">
+      <li class="rv"><span>1</span><h3>Análisis y comprensión de necesidades</h3></li>
+      <li class="rv"><span>2</span><h3>Planeación y definición de requerimientos</h3></li>
+      <li class="rv"><span>3</span><h3>Diseño de arquitectura y solución</h3></li>
+      <li class="rv"><span>4</span><h3>Desarrollo e implementación</h3></li>
+      <li class="rv"><span>5</span><h3>Pruebas y validación</h3></li>
+      <li class="rv"><span>6</span><h3>Entrega, soporte y evolución</h3></li>
+    </ol>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="sec lt">
+  <div class="wrap">
+    <p class="kick">Contacto y ubicación</p>
+    <h2>Hablemos de tu proyecto</h2>
+    <p class="intro">Sodevweb fue creada en Medellín en 2024 y actualmente desarrolla sus actividades desde Manizales, atendiendo proyectos en cualquier parte de Colombia.</p>
+    <div class="cgrid2">
+      <div class="info">
+        <svg class="art" viewBox="0 0 400 170" role="img" aria-label="Mapa estilizado con un marcador de ubicación"><rect class="bg" width="400" height="170" rx="16"/><path class="ln" opacity=".35" d="M0 40h400M0 90h400M0 140h400M70 0v170M170 0v170M270 0v170M350 0v170"/><path class="ln" d="M20 130C110 120 130 60 220 80S330 40 390 30"/><path class="g1 pin" d="M210 24a28 28 0 0 0-28 28c0 20 28 52 28 52s28-32 28-52a28 28 0 0 0-28-28Z"/><circle class="wh" cx="210" cy="52" r="10"/></svg>
+        <ul class="clist">
+          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-mail"/></svg><div><strong>Correo corporativo</strong><a href="mailto:sodevweb26@gmail.com">sodevweb26@gmail.com</a></div></li>
+          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-wa"/></svg><div><strong>WhatsApp</strong><a class="wa" href="https://wa.me/573015521297" target="_blank" rel="noopener noreferrer" data-texto="Hola, quiero información sobre los servicios de Sodevweb.">+57 301 552 1297</a></div></li>
+          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Dirección</strong>Edificio Multiplaza El Cable, Cra. 21 #64A-33, Oficina 201, Manizales, Caldas, Colombia</div></li>
+        </ul>
+        <div class="acts"><a class="btn mailto" href="mailto:sodevweb26@gmail.com" data-asunto="Solicitud de cotización – Sodevweb">Solicitar cotización</a><a class="btn ghost mailto" href="mailto:sodevweb26@gmail.com" data-asunto="Solicitud de asesoría – Sodevweb">Solicitar asesoría</a></div>
+      </div>
+      <form id="form" class="form" novalidate>
+        <h3>Escríbenos</h3>
+        <div class="fld"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" aria-describedby="e-nombre"><small class="err" id="e-nombre" role="alert"></small></div>
+        <div class="fld"><label for="f-correo">Correo electrónico</label><input id="f-correo" name="correo" type="email" autocomplete="email" aria-describedby="e-correo"><small class="err" id="e-correo" role="alert"></small></div>
+        <div class="fld"><label for="f-empresa">Empresa o institución <span class="mut">(opcional)</span></label><input id="f-empresa" name="empresa" type="text" autocomplete="organization"></div>
+        <div class="fld"><label for="f-servicio">Servicio de interés</label>
+          <select id="f-servicio" name="servicio" aria-describedby="e-servicio"><option value="">Selecciona una opción</option><option>Ingeniería y Desarrollo de Software</option><option>Aplicaciones y Plataformas Digitales</option><option>Integraciones y Automatización</option><option>Infraestructura y Arquitectura Tecnológica</option><option>Consultoría y Evolución Tecnológica</option><option>Formación y Capacitación Tecnológica</option><option>Capacitación empresarial y asesoría</option></select><small class="err" id="e-servicio" role="alert"></small></div>
+        <div class="fld"><label for="f-mensaje">Mensaje</label><textarea id="f-mensaje" name="mensaje" rows="5" aria-describedby="e-mensaje"></textarea><small class="err" id="e-mensaje" role="alert"></small></div>
+        <div class="acts"><button class="btn" type="submit">Enviar por correo</button><button class="btn ghost" type="button" id="enviarWA">Enviar por WhatsApp</button></div>
+        <p id="fmsg" class="fmsg" role="status" aria-live="polite" hidden></p>
+      </form>
+    </div>
+    <div class="mapa">
+      <iframe id="mapa" title="Mapa de la ubicación de Sodevweb en Manizales" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Edificio+Multiplaza+El+Cable%2C+Cra.+21+%2364A-33%2C+Manizales%2C+Caldas%2C+Colombia&amp;output=embed"></iframe>
+      <a class="btn ghost sm" href="https://www.google.com/maps/search/?api=1&amp;query=Edificio+Multiplaza+El+Cable%2C+Cra.+21+%2364A-33%2C+Manizales%2C+Caldas%2C+Colombia" target="_blank" rel="noopener noreferrer">Abrir en Google Maps<svg width="16" height="16" aria-hidden="true"><use href="#i-ext"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot dk">
+  <div class="wrap fgrid">
+    <div><div class="logo-badge sm"><img src="LOGO_SODEVWEB.jpeg" width="1254" height="1254" alt="Logotipo de Sodevweb" loading="lazy"></div><p class="mut">Ingeniería de Software, Tecnología y Formación.</p><p class="mut">Creada en Medellín en 2024. Desarrollo desde Manizales, Caldas, para todo Colombia.</p></div>
+    <div><h3>Navegación</h3><ul class="flinks"><li><a href="#nosotros">Nosotros</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#soluciones">Soluciones</a></li><li><a href="#cursos">Cursos gratuitos</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+    <div><h3>Canales</h3><ul class="flinks"><li><a href="https://www.youtube.com/@sodevweb26" target="_blank" rel="noopener noreferrer">YouTube: Sodevweb</a></li><li><a href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener noreferrer">YouTube: Técnicos UdeCaldas</a></li><li><a href="mailto:sodevweb26@gmail.com">sodevweb26@gmail.com</a></li><li><a class="wa" href="https://wa.me/573015521297" target="_blank" rel="noopener noreferrer" data-texto="Hola, quiero información sobre Sodevweb.">WhatsApp +57 301 552 1297</a></li></ul></div>
+  </div>
+  <p class="wrap mut copy">© <span id="anio">2026</span> Sodevweb. Todos los derechos reservados. Edificio Multiplaza El Cable, Cra. 21 #64A-33, Oficina 201, Manizales, Caldas, Colombia.</p>
+</footer>
+
+<a id="wa-flot" class="flot wa" href="https://wa.me/573015521297" target="_blank" rel="noopener noreferrer" data-texto="Hola, quiero información sobre los servicios de Sodevweb." aria-label="Escribir a Sodevweb por WhatsApp"><svg width="30" height="30" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<button id="subir" class="up" type="button" aria-label="Volver al inicio"><svg width="22" height="22" aria-hidden="true"><use href="#i-up"/></svg></button>
+<script src="script.js"></script>
 </body>
 </html>
