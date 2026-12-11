@@ -161,3 +161,26 @@ $("#enviarWA").addEventListener("click", () => {
   const w = open("https://wa.me/" + WA + "?text=" + encodeURIComponent("Hola, soy " + d.nombre + ".\n" + texto(d)), "_blank", "noopener");
   aviso(w ? "Se abrió WhatsApp con tu mensaje. Pulsa Enviar en la aplicación para completar el envío." : "Tu navegador bloqueó la ventana. Usa el botón de WhatsApp de la sección de contacto.", !w);
 });
+
+/* ---------- Tema claro (sol) / oscuro (luna) ---------- */
+const metaTema = document.querySelector('meta[name="theme-color"]');
+function aplicarTema(t){
+  document.documentElement.dataset.theme = t;
+  $$(".tb").forEach(b => b.setAttribute("aria-pressed", b.dataset.tema === t));
+  if(metaTema) metaTema.content = t === "dark" ? "#071931" : "#e3f3ff";
+  try{localStorage.setItem("sodevweb-tema", t)}catch(e){}
+}
+$$(".tb").forEach(b => b.addEventListener("click", () => aplicarTema(b.dataset.tema)));
+aplicarTema(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
+
+/* ---------- Galería con ampliación ---------- */
+(() => {
+  const lb = $("#lb"); if(!lb || !lb.showModal) return;
+  const fotos = $$(".gb"), im = $("#lb-img"), cap = $("#lb-cap"); let i = 0;
+  const ver = n => {i = (n + fotos.length) % fotos.length; const f = fotos[i]; im.src = f.dataset.src; im.alt = f.dataset.alt; cap.textContent = f.dataset.alt};
+  fotos.forEach((f, n) => f.addEventListener("click", () => {ver(n); lb.showModal()}));
+  $("#lb-x").addEventListener("click", () => lb.close());
+  $("#lb-p").addEventListener("click", () => ver(i - 1)); $("#lb-n").addEventListener("click", () => ver(i + 1));
+  lb.addEventListener("click", e => {if(e.target === lb) lb.close()});
+  lb.addEventListener("keydown", e => {if(e.key === "ArrowLeft") ver(i - 1); else if(e.key === "ArrowRight") ver(i + 1)});
+})();
